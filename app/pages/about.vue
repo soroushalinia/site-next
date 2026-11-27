@@ -231,7 +231,7 @@ useSeoMeta({
                 v-if="skillLogos[skill]"
                 :src="`/images/technologies/${skillLogos[skill]}`"
                 alt=""
-                class="size-3.5 shrink-0 object-contain"
+                class="size-3.5 shrink-0 object-contain grayscale dark:invert"
               />
               <UIcon
                 v-else
