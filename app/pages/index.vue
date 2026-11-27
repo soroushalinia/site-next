@@ -99,8 +99,6 @@ useSeoMeta({
       >
         <UIcon name="i-lucide-map-pin" class="size-4 sm:size-5 shrink-0" />
         <span>{{ t("home_page.location") }}</span>
-        <span class="text-muted-foreground/50">|</span>
-        <span>{{ t("home_page.remote_available") }}</span>
       </div>
 
       <div

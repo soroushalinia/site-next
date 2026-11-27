@@ -23,7 +23,9 @@ const experience = computed(
       title: string;
       company: string;
       url?: string;
+      summary?: string;
       description: string[];
+      technologies?: string[];
     }[],
 );
 
@@ -174,6 +176,9 @@ useSeoMeta({
                   item.company
                 }}</span>
               </div>
+              <p v-if="item.summary" class="mt-2 text-sm leading-relaxed">
+                {{ item.summary }}
+              </p>
               <ul
                 class="mt-2 flex flex-col gap-1.5 list-disc ps-5 text-sm text-muted-foreground leading-relaxed"
                 :dir="isFa ? 'rtl' : 'ltr'"
@@ -182,6 +187,10 @@ useSeoMeta({
                   {{ point }}
                 </li>
               </ul>
+              <p v-if="item.technologies?.length" class="mt-3 text-sm leading-relaxed">
+                <strong>{{ t("about_page.technologies") }}</strong>
+                <bdi dir="ltr">{{ item.technologies.join(", ") }}</bdi>
+              </p>
             </div>
           </div>
         </div>

@@ -1,13 +1,30 @@
 {
   "title": "Home",
-  "description": "Soroush Alinia - Software Engineer / DevSecOps",
+  "description": "Soroush Alinia - DevOps Engineer",
   "hero": {
     "greeting": "Soroush Alinia",
-    "subtitle": "Software Engineer / DevSecOps",
+    "subtitle": "DevOps Engineer",
     "description": "I build modern web applications with cutting-edge technologies. Passionate about clean code, great UX, and open source."
   },
   "about": {
     "experience": [
+      {
+        "period": "Mehr 1405 - Present",
+        "title": "DevOps Engineer",
+        "company": "Asiatech",
+        "summary": "Responsible for maintaining, improving, and ensuring the reliability of enterprise infrastructure and containerized services across development, staging, and production environments.",
+        "description": [
+          "Manage and troubleshoot Kubernetes and k0s clusters, ensuring application availability and infrastructure stability.",
+          "Maintain GitOps workflows, CI/CD pipelines, container registries, and application deployment processes.",
+          "Investigate infrastructure and application incidents, perform root cause analysis, and implement preventive measures.",
+          "Configure and maintain reverse proxies, load balancers, TLS certificates, and container networking.",
+          "Monitor infrastructure health, application performance, resource utilization, and service availability.",
+          "Plan and execute infrastructure upgrades, database migrations, and controlled production changes with minimal downtime.",
+          "Contribute to disaster recovery planning, backup strategies, and infrastructure resilience.",
+          "Collaborate with software engineering, network, security, and operations teams to resolve infrastructure-related issues."
+        ],
+        "technologies": ["Kubernetes", "k0s", "Docker", "containerd", "Calico", "Argo CD", "GitLab CI/CD", "Nexus Repository", "NGINX", "HAProxy", "Zabbix", "Elasticsearch", "Kibana", "PostgreSQL", "Redis", "RabbitMQ", "MinIO", "VMware", "Linux", "Git", "Bash"]
+      },
       {
         "period": "Dec 2025 - Present",
         "title": "Open Source Contributor",

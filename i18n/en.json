@@ -1,6 +1,6 @@
 {
     "seo": {
-        "default_description": "I'm a software engineer working across DevOps, backend, and frontend, with a primary focus on Go and Python. I build and maintain platforms, automate workflows, and develop tooling, with a strong emphasis on architecture and system design."
+        "default_description": "I’m a DevOps Engineer. I build and maintain infrastructure, automate deployments, and monitor services. I use Go and Python to develop tools and also have experience in system design and backend and frontend development."
     },
     "navbar": {
         "home": "Home",
@@ -19,11 +19,10 @@
         "cta_projects": "View Projects",
         "cta_contact": "Contact Me",
         "recent_projects": "Recent Projects",
-        "job_title": "Software Engineer / DevSecOps",
-        "location": "Tehran, Iran",
-        "remote_available": "Available worldwide (Remote)",
+        "job_title": "DevOps Engineer",
+        "location": "Tehran",
         "download_cv": "Download CV",
-        "bio": "I'm a software engineer working across DevOps, backend, and frontend, with a primary focus on Go and Python. I build and maintain platforms, automate workflows, and develop tooling, with a strong emphasis on architecture and system design.",
+        "bio": "I’m a DevOps Engineer. I build and maintain infrastructure, automate deployments, and monitor services. I use Go and Python to develop tools and also have experience in system design and backend and frontend development.",
         "contact_heading": "Have an opportunity, a question, or just want to say hi?",
         "contact_send": "Send me a message",
         "contact_send_hint": "It opens your mail client pre-filled.",
@@ -34,9 +33,10 @@
     "github_more": "More"
     },
     "about_page": {
+        "technologies": "Technology stack",
         "title": "About",
         "description": "Background, experience, and the technologies I work with.",
-        "bio": "I'm a software engineer working across DevOps, backend, and frontend, with a primary focus on Go and Python. I build and maintain platforms, automate workflows, and develop tooling, with a strong emphasis on architecture and system design.",
+        "bio": "I’m a DevOps Engineer. I build and maintain infrastructure, automate deployments, and monitor services. I use Go and Python to develop tools and also have experience in system design and backend and frontend development.",
         "experience_title": "Experience",
         "skills_title": "Skills",
         "certificates_title": "Certificates"
