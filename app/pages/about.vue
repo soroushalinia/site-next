@@ -25,7 +25,6 @@ const experience = computed(
       url?: string;
       summary?: string;
       description: string[];
-      technologies?: string[];
     }[],
 );
 
@@ -187,10 +186,6 @@ useSeoMeta({
                   {{ point }}
                 </li>
               </ul>
-              <p v-if="item.technologies?.length" class="mt-3 text-sm leading-relaxed">
-                <strong>{{ t("about_page.technologies") }}</strong>
-                <bdi dir="ltr">{{ item.technologies.join(", ") }}</bdi>
-              </p>
             </div>
           </div>
         </div>

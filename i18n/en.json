@@ -33,7 +33,6 @@
     "github_more": "More"
     },
     "about_page": {
-        "technologies": "Technology stack",
         "title": "About",
         "description": "Background, experience, and the technologies I work with.",
         "bio": "I’m a DevOps Engineer. I build and maintain infrastructure, automate deployments, and monitor services. I use Go and Python to develop tools and also have experience in system design and backend and frontend development.",

@@ -19,11 +19,9 @@
           "رخدادهای زیرساخت و برنامه‌ها را بررسی می‌کنم، علت اصلی آن‌ها را پیدا می‌کنم و برای جلوگیری از تکرارشان اقدام می‌کنم.",
           "پروکسی‌های معکوس، توزیع‌کننده‌های بار، گواهی‌های TLS و شبکهٔ کانتینرها را پیکربندی و نگه‌داری می‌کنم.",
           "سلامت زیرساخت، عملکرد برنامه‌ها، مصرف منابع و دسترس‌پذیری سرویس‌ها را پایش می‌کنم.",
-          "ارتقای زیرساخت، مهاجرت پایگاه‌های داده و تغییرات کنترل‌شده در محیط عملیاتی را طوری برنامه‌ریزی و اجرا می‌کنم که وقفهٔ سرویس به حداقل برسد.",
           "در تدوین برنامهٔ بازیابی پس از بحران، طراحی راهبردهای پشتیبان‌گیری و افزایش تاب‌آوری زیرساخت مشارکت می‌کنم.",
           "برای رفع مشکلات زیرساختی با تیم‌های مهندسی نرم‌افزار، شبکه، امنیت و عملیات همکاری می‌کنم."
-        ],
-        "technologies": ["Kubernetes", "k0s", "Docker", "containerd", "Calico", "Argo CD", "GitLab CI/CD", "Nexus Repository", "NGINX", "HAProxy", "Zabbix", "Elasticsearch", "Kibana", "PostgreSQL", "Redis", "RabbitMQ", "MinIO", "VMware", "Linux", "Git", "Bash"]
+        ]
       },
       {
         "period": "دی ۱۴۰۴ - اکنون",
@@ -66,12 +64,12 @@
       },
       {
         "category": "لینوکس و سیستم‌ها",
-        "items": ["Linux", "مدیریت لینوکس", "Systemd", "اسکریپت‌نویسی Bash", "رفع اشکال شبکه"],
+        "items": ["Linux", "مدیریت لینوکس", "Systemd", "VMware", "اسکریپت‌نویسی Bash", "رفع اشکال شبکه"],
         "icon": "i-lucide-terminal"
       },
       {
         "category": "کانتینر و ارکستراسیون",
-        "items": ["Kubernetes", "Docker", "Helm", "RBAC", "Ingress"],
+        "items": ["Kubernetes", "k0s", "Docker", "containerd", "Helm", "RBAC", "Ingress"],
         "icon": "i-lucide-boxes"
       },
       {
@@ -91,12 +89,12 @@
       },
       {
         "category": "مانیتورینگ و لاگ",
-        "items": ["Prometheus", "Grafana", "Loki", "Alertmanager", "ELK Stack"],
+        "items": ["Prometheus", "Grafana", "Loki", "Alertmanager", "Zabbix", "ELK Stack"],
         "icon": "i-lucide-activity"
       },
       {
         "category": "شبکه و وب",
-        "items": ["Nginx", "Traefik", "ریورس‌پروکسی", "DNS", "TCP/IP", "SSL/TLS"],
+        "items": ["Nginx", "HAProxy", "Calico", "Traefik", "ریورس‌پروکسی", "DNS", "TCP/IP", "SSL/TLS"],
         "icon": "i-lucide-globe"
       },
       {

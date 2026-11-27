@@ -19,11 +19,9 @@
           "Investigate infrastructure and application incidents, perform root cause analysis, and implement preventive measures.",
           "Configure and maintain reverse proxies, load balancers, TLS certificates, and container networking.",
           "Monitor infrastructure health, application performance, resource utilization, and service availability.",
-          "Plan and execute infrastructure upgrades, database migrations, and controlled production changes with minimal downtime.",
           "Contribute to disaster recovery planning, backup strategies, and infrastructure resilience.",
           "Collaborate with software engineering, network, security, and operations teams to resolve infrastructure-related issues."
-        ],
-        "technologies": ["Kubernetes", "k0s", "Docker", "containerd", "Calico", "Argo CD", "GitLab CI/CD", "Nexus Repository", "NGINX", "HAProxy", "Zabbix", "Elasticsearch", "Kibana", "PostgreSQL", "Redis", "RabbitMQ", "MinIO", "VMware", "Linux", "Git", "Bash"]
+        ]
       },
       {
         "period": "Dec 2025 - Present",
@@ -66,12 +64,12 @@
       },
       {
         "category": "Linux & Systems",
-        "items": ["Linux", "Linux Administration", "Systemd", "Bash Scripting", "Network Troubleshooting"],
+        "items": ["Linux", "Linux Administration", "Systemd", "VMware", "Bash Scripting", "Network Troubleshooting"],
         "icon": "i-lucide-terminal"
       },
       {
         "category": "Containers & Orchestration",
-        "items": ["Kubernetes", "Docker", "Helm", "RBAC", "Ingress"],
+        "items": ["Kubernetes", "k0s", "Docker", "containerd", "Helm", "RBAC", "Ingress"],
         "icon": "i-lucide-boxes"
       },
       {
@@ -91,12 +89,12 @@
       },
       {
         "category": "Monitoring & Logging",
-        "items": ["Prometheus", "Grafana", "Loki", "Alertmanager", "ELK Stack"],
+        "items": ["Prometheus", "Grafana", "Loki", "Alertmanager", "Zabbix", "ELK Stack"],
         "icon": "i-lucide-activity"
       },
       {
         "category": "Networking & Web",
-        "items": ["Nginx", "Traefik", "Reverse Proxies", "DNS", "TCP/IP", "SSL/TLS"],
+        "items": ["Nginx", "HAProxy", "Calico", "Traefik", "Reverse Proxies", "DNS", "TCP/IP", "SSL/TLS"],
         "icon": "i-lucide-globe"
       },
       {
