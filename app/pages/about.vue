@@ -129,26 +129,6 @@ useSeoMeta({
 
 <template>
   <div class="flex flex-col gap-16 py-12">
-    <svg width="0" height="0" class="absolute" aria-hidden="true">
-      <defs>
-        <filter id="skill-blue-light" color-interpolation-filters="sRGB">
-          <feColorMatrix type="saturate" values="0" />
-          <feComponentTransfer>
-            <feFuncR type="table" tableValues="0.161 0.94" />
-            <feFuncG type="table" tableValues="0.322 0.97" />
-            <feFuncB type="table" tableValues="0.851 1" />
-          </feComponentTransfer>
-        </filter>
-        <filter id="skill-blue-dark" color-interpolation-filters="sRGB">
-          <feColorMatrix type="saturate" values="0" />
-          <feComponentTransfer>
-            <feFuncR type="table" tableValues="0.376 0.027" />
-            <feFuncG type="table" tableValues="0.647 0.067" />
-            <feFuncB type="table" tableValues="0.980 0.122" />
-          </feComponentTransfer>
-        </filter>
-      </defs>
-    </svg>
     <div class="text-center reveal">
       <h1 class="text-3xl sm:text-4xl font-bold">
         {{ t("about_page.title") }}
@@ -306,10 +286,10 @@ useSeoMeta({
 
 <style scoped>
 .skill-logo {
-  filter: url("#skill-blue-light");
+  filter: grayscale(1) contrast(0.65) sepia(1) saturate(6) hue-rotate(185deg);
 }
 
-:global(.dark) .skill-logo {
-  filter: url("#skill-blue-dark");
+:where(.dark) .skill-logo {
+  filter: grayscale(1) invert(1) contrast(0.65) sepia(1) saturate(4) hue-rotate(175deg);
 }
 </style>
