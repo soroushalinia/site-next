@@ -28,6 +28,17 @@ const experience = computed(
     }[],
 );
 
+const skillLogos: Record<string, string> = {
+  Zabbix: "zabbix.svg",
+  HAProxy: "haproxy.svg",
+  VMware: "vmware.svg",
+  k0s: "k0s.png",
+  containerd: "containerd.svg",
+  Calico: "calico.png",
+  Loki: "loki.svg",
+  Alertmanager: "alertmanager.svg",
+};
+
 const skillIcons: Record<string, string> = {
   Python: "i-simple-icons-python",
   Golang: "i-simple-icons-go",
@@ -37,12 +48,15 @@ const skillIcons: Record<string, string> = {
   TypeScript: "i-simple-icons-typescript",
   Linux: "i-simple-icons-linux",
   "Linux Administration": "i-simple-icons-linux",
+  "مدیریت لینوکس": "i-simple-icons-linux",
   Systemd: "i-lucide-terminal",
   "Bash Scripting": "i-lucide-terminal",
+  "اسکریپت‌نویسی Bash": "i-lucide-terminal",
   "Network Troubleshooting": "i-lucide-network",
+  "رفع اشکال شبکه": "i-lucide-network",
   Docker: "i-simple-icons-docker",
   Kubernetes: "i-simple-icons-kubernetes",
-  Helm: "i-lucide-compass",
+  Helm: "i-simple-icons-helm",
   RBAC: "i-lucide-shield",
   Ingress: "i-lucide-route",
   "MinIO (S3)": "i-simple-icons-minio",
@@ -52,6 +66,7 @@ const skillIcons: Record<string, string> = {
   Ansible: "i-simple-icons-ansible",
   Nginx: "i-simple-icons-nginx",
   "Reverse Proxies": "i-lucide-forward",
+  "ریورس‌پروکسی": "i-lucide-forward",
   DNS: "i-lucide-globe",
   "TCP/IP": "i-lucide-network",
   "SSL/TLS": "i-lucide-lock",
@@ -64,8 +79,6 @@ const skillIcons: Record<string, string> = {
   ArgoCD: "i-simple-icons-argo",
   Prometheus: "i-simple-icons-prometheus",
   Grafana: "i-simple-icons-grafana",
-  Loki: "i-lucide-activity",
-  Alertmanager: "i-lucide-bell",
   "ELK Stack": "i-simple-icons-elasticsearch",
   RabbitMQ: "i-simple-icons-rabbitmq",
   Kafka: "i-simple-icons-apachekafka",
@@ -214,7 +227,14 @@ useSeoMeta({
               :key="skill"
               class="inline-flex items-center gap-1 px-2.5 py-1 rounded-sm text-xs font-medium bg-primary/10 text-primary"
             >
+              <img
+                v-if="skillLogos[skill]"
+                :src="`/images/technologies/${skillLogos[skill]}`"
+                alt=""
+                class="size-3.5 shrink-0 object-contain"
+              />
               <UIcon
+                v-else
                 :name="skillIcons[skill] || 'i-lucide-circle'"
                 class="size-3.5"
               />
